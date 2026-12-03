@@ -1,2 +1,1 @@
-# RNA_Polypeptide_PS
-MD simulations of RNA-Polypeptide phase separation
+Each directory contains the input files for molecular dynamics simulations, along with two subdirectories: parameters/, which contains the simulation parameters, and trajectory/, which stores the simulation trajectories. 
