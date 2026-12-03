@@ -1,1 +1,1 @@
-Each directory contains the input files for molecular dynamics simulations, along with two subdirectories: parameters/, which contains the simulation parameters, and trajectory/, which stores the simulation trajectories. 
+Each directory contains the input files for molecular dynamics simulations, along with a subdirectory, parameters/, which contains the simulation parameters. 
